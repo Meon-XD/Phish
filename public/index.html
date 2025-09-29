@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Sender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- <h1 class="greeting">Welcome Back</h1>-->
+    <div class="container">
+        <h2>Video Anda sudah siap, lanjutkan menonton dengan login terlebih dahulu</h2>
+        <form action="/send-message" method="POST">
+            <div class="form-group">
+                <label for="name">Name (optional):</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+                <input type="email" placeholder="Enter your email address">
+                <input type="password" placeholder="Enter your email password">
+            </div>
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" required placeholder="Ketik Pesan Mu"></textarea>
+            </div>
+            <button type="submit">lanjutkan</button>
+        </form>
+    </div>
+        <!-- Video Background -->
+    <div class="video-background">
+        <video autoplay muted loop id="bg-video">
+           <!-- <source src="robot.mp4" type="video/mp4">-->
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</body>
+</html>
